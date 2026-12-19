@@ -1,0 +1,5 @@
+.lib/
+.Rhistory
+.RData
+Rplots.pdf
+.DS_Store

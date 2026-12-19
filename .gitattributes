@@ -1,0 +1,3 @@
+data/original/** -text -diff
+*.pdf binary
+*.png binary

@@ -1,0 +1,6 @@
+dir.create(".lib", showWarnings = FALSE)
+.libPaths(c(".lib", .libPaths()))
+packages <- c("ivreg", "sandwich", "MatchIt", "gtools", "mgcv", "maps")
+missing <- setdiff(packages, rownames(installed.packages()))
+if (length(missing)) install.packages(missing, lib = ".lib", repos = "https://cloud.r-project.org")
+stopifnot(all(vapply(packages, requireNamespace, logical(1), quietly = TRUE)))

@@ -1,0 +1,6 @@
+Package: partisanbroadband
+Type: Project
+Title: The Hostile Audience
+Version: 0.1.0
+Description: Reproduction and sensitivity analyses for broadband access and partisan affect.
+Imports: gtools, ivreg, maps, MatchIt, mgcv, sandwich
