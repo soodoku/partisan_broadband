@@ -1,0 +1,32 @@
+# Generated from https://github.com/soodoku/soodoku.github.io/blob/main/research/catalog.json
+# Edit the catalog, not this file.
+cff-version: 1.2.0
+message: If you use these materials, please cite the paper.
+title: "Replication materials for: The Hostile Audience: The Effect of Access to Broadband Internet on Partisan Affect"
+authors:
+  - given-names: "Yphtach"
+    family-names: "Lelkes"
+  - given-names: "Gaurav"
+    family-names: "Sood"
+  - given-names: "Shanto"
+    family-names: "Iyengar"
+repository-code: "https://github.com/soodoku/partisan_broadband"
+url: "https://gsood.com/research/the-hostile-audience-the-effect-of-access-to-broadband-internet-on-partisan-affect/"
+preferred-citation:
+  type: article
+  title: "The Hostile Audience: The Effect of Access to Broadband Internet on Partisan Affect"
+  authors:
+    - given-names: "Yphtach"
+      family-names: "Lelkes"
+    - given-names: "Gaurav"
+      family-names: "Sood"
+    - given-names: "Shanto"
+      family-names: "Iyengar"
+  journal: "American Journal of Political Science"
+  volume: "61"
+  issue: "1"
+  start: "5"
+  end: "20"
+  year: 2017
+  doi: "10.1111/ajps.12237"
+  url: "https://doi.org/10.1111/ajps.12237"
