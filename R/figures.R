@@ -66,7 +66,7 @@ intervals <- function(d, labels, heading, name) {
   segments(d$lower, i, d$upper, i, col = teal, lwd = 2)
   dev.off()
 }
-intervals(as.data.frame(minutes), rownames(minutes), "Adjusted minutes on partisan sites", "3")
+intervals(as.data.frame(visits), rownames(visits), "Adjusted visits to partisan sites", "3")
 start("4")
 par(mfrow = c(1,2), mar = c(4, 4, 3, 1))
 for (y in outcomes) {

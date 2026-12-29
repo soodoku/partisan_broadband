@@ -22,8 +22,8 @@ means <- function(m, d, values) {
   se <- sqrt(drop(a %*% vcov(m) %*% a))
   family(m)$linkinv(c(estimate = b, lower = b - 1.96 * se, upper = b + 1.96 * se))
 }
-minutes <- t(sapply(levels(matched12$speed), function(s) means(media, matched12, list(speed = s))))
-save_table(data.frame(speed = rownames(minutes), minutes), "minutes")
+visits <- t(sapply(levels(matched12$speed), function(s) means(media, matched12, list(speed = s))))
+save_table(data.frame(speed = rownames(visits), visits), "visits")
 
 # Despite the suffix, the archive stores an R workspace here.
 load(input("CopyOfanes_timeseries_2012.sav"))
