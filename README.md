@@ -45,4 +45,4 @@ Setup installs missing packages in the ignored local library. The analysis runs 
 
 [Original files](data/original) preserve Dataverse version 1.2, including historical R code. [Current code](R) starts from the deposited analysis files. The [analysis notes](docs/analysis.md) identify the missing inputs for Table E1 and explain differences from the paper. Tables are CSV files with unrounded estimates.
 
-[State map](figs/1.png) · [Subscriptions](figs/2.png) · [comScore minutes](figs/3.png) · [ANES visits](figs/4.png) · [Policy scores](figs/A1.png) · [High-speed use](figs/C1.png)
+[State map](figs/1.png) · [Subscriptions](figs/2.png) · [comScore visits](figs/3.png) · [ANES visits](figs/4.png) · [Policy scores](figs/A1.png) · [High-speed use](figs/C1.png)

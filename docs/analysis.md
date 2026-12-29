@@ -10,7 +10,7 @@ The central result in [Table 1](../tabs/table1.csv) reproduces to the printed pr
 | Do ratings vary with provider availability? | Equally weighted partisans and leaners in 2004 and 2008, using the part of log provider counts predicted by log policy scores after adjustment | [Main estimates](../tabs/table1.csv), [controls](../tabs/D1_D2.csv) |
 | Is that relationship different by year or interest? | Instrument the corresponding provider interaction with the policy interaction | [Table 2](../tabs/table2.csv) |
 | Does terrain give similar results? | Compare respondents across terrain categories or county slopes within year | [Tables D3–D4](../tabs/D3_D4.csv) |
-| Do broadband users visit partisan sites more often? | Matched households in comScore and matched respondents in ANES and Pew | [Minutes](../tabs/minutes.csv), [visits](../tabs/figure4.csv), [Pew](../tabs/E5.csv) |
+| Do broadband users visit partisan sites more often? | Matched machines in comScore and matched respondents in ANES and Pew | [comScore visits](../tabs/visits.csv), [visits](../tabs/figure4.csv), [Pew](../tabs/E5.csv) |
 
 ## From the survey to the estimate
 
@@ -55,7 +55,7 @@ The [validation regressions](../tabs/validation.csv) include prior partisan affe
 
 [Figures 1](../figs/1.png) and [A1](../figs/A1.png) show the logged and raw policy index. [Figure 2](../figs/2.png) smooths an ordinal subscription category per 1,000 households. The category number is not a subscriber count. [Figure C1](../figs/C1.png) uses a binomial smooth for binary high-speed use because the original Gaussian smooth can exceed one. Six 2008 ZIP codes repeat across states with identical counts. Collapsing identical ZIP-provider pairs removes [three extra joined records](../tabs/zip_join.csv).
 
-[Figure 3](../figs/3.png) uses the deposited matched comScore file. Adjusted minutes are 15.88 versus 8.29. The 36,239 matched households cannot reproduce the 39,393 unmatched observations in Table E1. The archive provides neither that full file nor code to derive the matched sample from it.
+[Figure 3](../figs/3.png) uses the deposited matched comScore file. The text on page 25 describes visit frequency, although the original axis says minutes. The outcome sums liberal and conservative site visits (`lib + con`) for each machine. Adjusted visits average 15.88 for broadband and 8.29 for dial-up. The 36,239 matched machines cannot reproduce the 39,393 unmatched observations in Table E1. The archive provides neither that full file nor code to derive the matched sample from it.
 
 [Figure 4](../figs/4.png) and [Figure 3](../figs/3.png) predict at the average model design vector, with model-based 95% intervals conditional on the match. The historical plotting packages and their defaults are not required. For ANES, [Table E2](../tabs/E2.csv) compares dial-up with broadband before and after matching in bins of the observed covariates. The match retains 313 dial-up and 1,314 broadband respondents of 4,599. [Table E3](../tabs/E3.csv) uses unmatched party-specific regressions.
 
